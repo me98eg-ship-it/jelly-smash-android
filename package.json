@@ -1,0 +1,16 @@
+{
+  "name": "jelly-smash-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper for the Jelly Smash HTML game",
+  "scripts": {
+    "android": "cap open android",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
